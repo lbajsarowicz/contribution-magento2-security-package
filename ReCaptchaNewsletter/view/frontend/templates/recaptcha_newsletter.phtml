@@ -23,9 +23,8 @@ $script = <<<JS
         $('#{$block->getRecaptchaId()}-container').appendTo('#newsletter-validate-detail');
     });
 JS;
-
-echo $secureRenderer->renderTag('script', [], $script, false);
 ?>
+<?= /* @noEscape */ $secureRenderer->renderTag('script', [], $script, false) ?>
 
 <script type="text/x-magento-init">
 {
