@@ -18,36 +18,26 @@ interface ReCaptchaConfigInterface
 {
     /**
      * Get website's Google API public key
-     *
-     * @return string
      */
     public function getWebsiteKey(): string;
 
     /**
      * Get configured captcha's theme
-     *
-     * @return string
      */
     public function getTheme(): string;
 
     /**
      * Get code of language to send notifications
-     *
-     * @return string
      */
     public function getLanguageCode(): string;
 
     /**
      * Returns minimum score setting
-     *
-     * @return float|null
      */
     public function getMinimumScore(): ?float;
 
     /**
      * Returns badge_position setting
-     *
-     * @return string
      */
     public function getBadgePosition(): string;
 }

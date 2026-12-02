@@ -6,6 +6,7 @@
         "magento/framework": "*",
         "magento/module-authorization": "*",
         "magento/module-re-captcha-frontend-ui": "*",
+        "magento/module-re-captcha-ui": "*",
         "magento/module-re-captcha-version-2-checkbox": "*",
         "magento/module-re-captcha-version-2-invisible": "*",
         "magento/module-re-captcha-version-3-invisible": "*",
