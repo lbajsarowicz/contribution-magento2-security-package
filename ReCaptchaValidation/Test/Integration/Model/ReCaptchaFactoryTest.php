@@ -13,6 +13,7 @@ use Magento\TestFramework\Helper\Bootstrap;
 use PHPUnit\Framework\TestCase;
 use ReCaptcha\ReCaptcha;
 use ReCaptcha\RequestMethod\CurlPost;
+use ReflectionProperty;
 
 class ReCaptchaFactoryTest extends TestCase
 {
@@ -21,7 +22,7 @@ class ReCaptchaFactoryTest extends TestCase
         $reCaptcha = Bootstrap::getObjectManager()->get(ReCaptchaFactory::class)
             ->create(['secret' => 'test-secret']);
 
-        $requestMethod = new \ReflectionProperty(ReCaptcha::class, 'requestMethod');
+        $requestMethod = new ReflectionProperty(ReCaptcha::class, 'requestMethod');
 
         self::assertInstanceOf(CurlPost::class, $requestMethod->getValue($reCaptcha));
     }
